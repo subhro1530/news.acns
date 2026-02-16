@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:1"/>
+      <stop offset="50%" style="stop-color:#120022;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#0a0014;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8B5CF6"/>
+      <stop offset="50%" style="stop-color:#EC4899"/>
+      <stop offset="100%" style="stop-color:#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <text x="600" y="270" text-anchor="middle" fill="url(#textGrad)" font-size="64" font-family="Arial, sans-serif" font-weight="bold">ACNS News</text>
+  <text x="600" y="340" text-anchor="middle" fill="#9CA3AF" font-size="28" font-family="Arial, sans-serif">AI-Powered Global News Intelligence</text>
+  <text x="600" y="400" text-anchor="middle" fill="#6B7280" font-size="18" font-family="Arial, sans-serif">news.acns.me</text>
+</svg>
